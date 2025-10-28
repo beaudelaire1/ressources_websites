@@ -20,3 +20,8 @@ db.sqlite3
 # Ignorer l'environnement virtuel
 venv/
 env/
+
+# Ignorer les configurations locales et les secrets
+**/local_settings.py
+*.env
+.env
