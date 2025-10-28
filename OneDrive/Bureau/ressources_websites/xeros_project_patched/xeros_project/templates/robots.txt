@@ -1,8 +1,0 @@
-# Ce fichier robots.txt informe les moteurs de recherche des règles
-# d'exploration de votre site. Par défaut, toutes les pages sont
-# accessibles. Le sitemap est indiqué pour faciliter l'indexation.
-
-User-agent: *
-Disallow:
-
-Sitemap: /sitemap.xml
