@@ -1,0 +1,22 @@
+# Ignorer les archives (corrige "Filename too long")
+archives/
+*.zip
+*.rar
+
+# Ignorer les dépôts imbriqués (corrige "embedded repository")
+Xeros/
+BIBLIOTEQUE_AEE/
+
+# Ignorer les fichiers d'IDE (corrige les warnings .idea)
+.idea/
+.vscode/
+
+# Ignorer le cache Python et les DB (pour les projets)
+__pycache__/
+*.pyc
+*.sqlite3
+db.sqlite3
+
+# Ignorer l'environnement virtuel
+venv/
+env/
